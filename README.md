@@ -2,6 +2,9 @@
 
 ![Map of Wisconsin school districts comparing spending per student and graduation rate](map/wi_spending_vs_graduation.png)
 
+
+##DATA UNDER REVISION
+
 My main question when creating this map was how correlated the actual per-student spending was to real outcome on graduation rate. Due to my background working for a school district, and having close family working in that same public school I thought it would be interesting to explore further. As a former employee of a public school district and with close family working in administrative roles in public schools, it is a topic that is very important to me. 
 
 ## What I did
